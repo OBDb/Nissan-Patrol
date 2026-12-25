@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     PATROL_ABS_STEER_ANG: -88.5
   response: 76005621208FC8B
+- expected_values:
+    PATROL_ABS_STEER_ANG: -39.6
+  response: 76005621208FE74
+- expected_values:
+    PATROL_ABS_STEER_ANG: -0.1
+  response: 76005621208FFFF

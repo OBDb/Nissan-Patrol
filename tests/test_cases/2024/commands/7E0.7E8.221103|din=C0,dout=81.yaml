@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     PATROL_VPWR_ECM: 13.2
   response: 7E804621103A5
+- expected_values:
+    PATROL_VPWR_ECM: 13.44
+  response: 7E804621103A8
