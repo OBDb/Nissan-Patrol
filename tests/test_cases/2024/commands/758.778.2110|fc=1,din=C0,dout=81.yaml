@@ -1,6 +1,15 @@
 command_id: 758.778.2110|fc=1,din=C0,dout=81
 test_cases:
 - expected_values:
+    PATROL_WHL_1_P: 0
+    PATROL_WHL_2_P: 0
+    PATROL_WHL_3_P: 0
+    PATROL_WHL_4_P: 0
+  response: |-
+    778100F611000000000
+    778210000F855000000
+    778220000FFFFFFFFFF
+- expected_values:
     PATROL_WHL_1_P: 33.75
     PATROL_WHL_2_P: 31.75
     PATROL_WHL_3_P: 32.75
@@ -35,4 +44,22 @@ test_cases:
   response: |-
     778100F611028A08F87
     778218D8DF855006E6E
+    778226E6EFFFFFFFFFF
+- expected_values:
+    PATROL_WHL_1_P: 36.25
+    PATROL_WHL_2_P: 34.25
+    PATROL_WHL_3_P: 36
+    PATROL_WHL_4_P: 35.75
+  response: |-
+    778100F611029CC9189
+    77821908FF855006E6E
+    778226E6EFFFFFFFFFF
+- expected_values:
+    PATROL_WHL_1_P: 35.75
+    PATROL_WHL_2_P: 34
+    PATROL_WHL_3_P: 35.75
+    PATROL_WHL_4_P: 35.25
+  response: |-
+    778100F61102DB48F88
+    778218F8DF855006E6E
     778226E6EFFFFFFFFFF
