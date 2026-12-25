@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221124|din=C0,dout=81
+test_cases:
+- expected_values:
+    PATROL_AF_ADJ_B2: -2
+  response: '7E80462112462'
+- expected_values:
+    PATROL_AF_ADJ_B2: -1
+  response: '7E80462112463'
+- expected_values:
+    PATROL_AF_ADJ_B2: 1
+  response: '7E80462112465'
+- expected_values:
+    PATROL_AF_ADJ_B2: 2
+  response: '7E80462112466'

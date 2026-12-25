@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221139|din=C0,dout=81
+test_cases:
+- expected_values:
+    PATROL_CAM_DUTY_B2: 0
+  response: '7E80462113900'
+- expected_values:
+    PATROL_CAM_DUTY_B2: 28.51562
+  response: '7E80462113949'
+- expected_values:
+    PATROL_CAM_DUTY_B2: 30.85938
+  response: 7E8046211394F
+- expected_values:
+    PATROL_CAM_DUTY_B2: 34.375
+  response: '7E80462113958'
+- expected_values:
+    PATROL_CAM_DUTY_B2: 38.67188
+  response: '7E80462113963'

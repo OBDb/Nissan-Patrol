@@ -1,0 +1,8 @@
+command_id: 740.760.221208|fc=1
+test_cases:
+- expected_values:
+    PATROL_ABS_STEER_ANG: 5.8
+  response: 76005621208003A
+- expected_values:
+    PATROL_ABS_STEER_ANG: -88.5
+  response: 76005621208FC8B
