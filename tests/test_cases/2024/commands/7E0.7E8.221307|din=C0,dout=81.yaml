@@ -1,0 +1,18 @@
+command_id: 7E0.7E8.221307|din=C0,dout=81
+test_cases:
+- expected_values:
+    PATROL_AC_COMP: 0
+    PATROL_IDLE_CTRL_MODE: 0
+  response: '7E8056213070442'
+- expected_values:
+    PATROL_AC_COMP: 0
+    PATROL_IDLE_CTRL_MODE: 1
+  response: '7E8056213070642'
+- expected_values:
+    PATROL_AC_COMP: 1
+    PATROL_IDLE_CTRL_MODE: 0
+  response: '7E8056213074442'
+- expected_values:
+    PATROL_AC_COMP: 1
+    PATROL_IDLE_CTRL_MODE: 1
+  response: '7E8056213074642'

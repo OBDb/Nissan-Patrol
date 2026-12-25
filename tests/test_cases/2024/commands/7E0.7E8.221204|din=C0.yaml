@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221204|din=C0
+test_cases:
+- expected_values:
+    PATROL_MAF_VOLTS: 1.225
+  response: 7E80562120400F5
+- expected_values:
+    PATROL_MAF_VOLTS: 2.255
+  response: 7E80562120401C3

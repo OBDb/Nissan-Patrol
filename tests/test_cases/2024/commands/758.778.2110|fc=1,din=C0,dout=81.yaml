@@ -1,0 +1,20 @@
+command_id: 758.778.2110|fc=1,din=C0,dout=81
+test_cases:
+- expected_values:
+    PATROL_WHL_1_P: 33.75
+    PATROL_WHL_2_P: 31.75
+    PATROL_WHL_3_P: 32.75
+    PATROL_WHL_4_P: 33
+  response: |-
+    778100F611000C8877F
+    778218384F869006E6E
+    778226E6EFFFFFFFFFF
+- expected_values:
+    PATROL_WHL_1_P: 34.25
+    PATROL_WHL_2_P: 32
+    PATROL_WHL_3_P: 33.25
+    PATROL_WHL_4_P: 33.5
+  response: |-
+    778100F611010688980
+    778218586F865006E6E
+    778226E6EFFFFFFFFFF
