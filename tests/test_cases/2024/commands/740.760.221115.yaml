@@ -7,5 +7,8 @@ test_cases:
     PATROL_APP: 4
   response: '7600462111508'
 - expected_values:
+    PATROL_APP: 12.5
+  response: '7600462111519'
+- expected_values:
     PATROL_APP: 15.5
   response: 760046211151F

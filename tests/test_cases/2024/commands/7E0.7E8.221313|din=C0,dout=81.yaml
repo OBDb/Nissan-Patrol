@@ -3,7 +3,15 @@ test_cases:
 - expected_values:
     PATROL_COOLING_FAN_HIGH: 0
     PATROL_COOLING_FAN_LOW: 0
+  response: '7E8056213130008'
+- expected_values:
+    PATROL_COOLING_FAN_HIGH: 0
+    PATROL_COOLING_FAN_LOW: 0
   response: '7E8056213130808'
+- expected_values:
+    PATROL_COOLING_FAN_HIGH: 0
+    PATROL_COOLING_FAN_LOW: 0
+  response: '7E8056213131008'
 - expected_values:
     PATROL_COOLING_FAN_HIGH: 0
     PATROL_COOLING_FAN_LOW: 0

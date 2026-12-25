@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22113C
+test_cases:
+- expected_values:
+    PATROL_IGN_ADVANCE: 19
+  response: 7E80462113C5D

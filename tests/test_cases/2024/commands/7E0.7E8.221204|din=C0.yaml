@@ -4,6 +4,9 @@ test_cases:
     PATROL_MAF_VOLTS: 1.225
   response: 7E80562120400F5
 - expected_values:
+    PATROL_MAF_VOLTS: 1.68
+  response: '7E8056212040150'
+- expected_values:
     PATROL_MAF_VOLTS: 2.255
   response: 7E80562120401C3
 - expected_values:
