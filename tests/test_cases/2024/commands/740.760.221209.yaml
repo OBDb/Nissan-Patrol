@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PATROL_BRAKE_MC_P: 2.60417
   response: '760056212090004'
+- expected_values:
+    PATROL_BRAKE_MC_P: 24.73958
+  response: '760056212090026'

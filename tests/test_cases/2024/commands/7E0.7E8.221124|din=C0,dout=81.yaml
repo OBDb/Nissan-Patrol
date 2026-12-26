@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     PATROL_AF_ADJ_B2: 4
   response: '7E80462112468'
+- expected_values:
+    PATROL_AF_ADJ_B2: 8
+  response: 7E8046211246C

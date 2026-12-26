@@ -7,5 +7,5 @@ test_cases:
     PATROL_TP_FR: 198.22428
   response: '76304620E2573'
 - expected_values:
-    PATROL_TP_FR: 237.86914
-  response: 76304620E258A
+    PATROL_TP_FR: 241.31652
+  response: 76304620E258C
