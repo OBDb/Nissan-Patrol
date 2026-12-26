@@ -142,6 +142,10 @@
     {"id": "PATROL_COOLING_FAN_LOW",  "path": "Engine", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "offon" }, "name": "Cooling fan low"},
     {"id": "PATROL_COOLING_FAN_HIGH", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Cooling fan high"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "307A"}, "freq": 30, "filter": { "years": [2017] },
+  "signals": [
+    {"id": "PATROL_SG_EOT", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "scalar" }, "name": "Engine oil thermal index", "description": "Experimental for the 2017 Australian Y62, gauge units unconfirmed."}
+  ]},
 { "hdr": "7E1", "rax": "7E9", "din": "C0", "dout": "81", "cmd": {"21": "01"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "PATROL_OUTPUT_SPD",   "path": "Movement",     "fmt": {"bix": 40,  "len": 16, "max": 65535,                                             "unit": "rpm"        }, "name": "Output speed"},

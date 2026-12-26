@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2017 Australian Y62, gauge units unconfirmed.
+command_id: 7E0.7E8.22307A|f=2017
+test_cases:
+- expected_values:
+    PATROL_SG_EOT: -50.0
+  response: '7E80462307A00'
+- expected_values:
+    PATROL_SG_EOT: 85.0
+  response: '7E80462307A87'
