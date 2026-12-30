@@ -178,3 +178,4 @@ unsupported_commands_by_ecu:
   - 7E0.221208|din=C0,dout=81:NI_MAFVB1
   - 7E0.221209|din=C0,dout=81:NI_MAF
   - 7E0.22122B|din=C0,dout=81:NI_CRUISE_VSS_SET
+  - 7E0.7E8.22307A|f=2010-2024,din=C0,dout=81:PATROL_EOT
